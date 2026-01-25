@@ -1,0 +1,59 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0e1823;
+}
+/* Main Header Styles */
+.main-header {}
+
+.main-navigation {}
+
+.main-logo {}
+
+.navigation-list {}
+
+.navigation-list-item {}
+/* End of Main Header Styles */
+
+/* Hero Section Styles */
+
+.hero {}
+
+.hero-container {}
+
+.main-title {
+    font-weight: 500;
+    font-size: 80px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #fbfbfb;
+    max-width: 1001px;
+    margin: 235px auto 24px auto;
+}
+
+.main-text {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: center;
+    color: rgba(251, 251, 251, 0.7);
+    max-width: 597px;
+    margin: 0 auto;
+    margin-bottom: 48px;
+}
+
+.link-hero {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #fbfbfb;
+    background: #1b414b;
+    border-radius: 15px;
+    padding: 16px 40px;
+    width: 179px;
+    height: 52px;
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+}
